@@ -1,0 +1,589 @@
+﻿@model List<PostgraduateResearchSupportManagement.Models.Submit.DocumentSubmission>
+@{
+    Layout = "_LayoutNoFooter";
+    ViewData["Title"] = "DASHBOARD | STUDENT";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/css/all.min.css" integrity="sha256-mmgLkCYLUQbXn0B1SRqzHar6dCnv9oZFPEC1g1cwlkk=" crossorigin="anonymous" />
+    <style>
+       
+        .error-message {
+            color: red;
+        }
+
+        .submission-feedback {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #2a2a2a;
+            border-radius: 8px;
+        }
+
+        .document-preview iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+
+        .no-file {
+            color: yellow;
+        }
+
+       
+        .content-area {
+            margin-left: 280px;
+            padding: 20px;
+        } 
+
+    </style>
+
+
+
+</head>
+<body>
+    <div class="side-menu">
+        <ul>
+            <li style="background-color: pink; font-size: 20px; font-weight: bold;"><span>Student Dashboard</span></li>
+            <li><img style="width:35px; height:35px" src="@Url.Content("~/images/quotation.png")">&nbsp;<span><a class="hover-a" style="text-decoration: none;" href="#Quotation">Request a quotation</a></span></li>
+            <li><img style="width:35px; height:35px" src="@Url.Content("~/images/evaluation.png")">&nbsp;<span><a class="hover-a" style=" text-decoration: none;" href="#Submit">Submit a research paper for evaluation</a></span></li>
+            <li><img style="width:35px; height:35px" src="@Url.Content("~/images/documents.png")">&nbsp;<span><a class="hover-a" style="text-decoration: none;" href="#Status">View status for submitted research papers</a></span></li>
+            <li><img style="width:35px; height:35px" src="@Url.Content("~/images/feedback.png")">&nbsp;<span><a class="hover-a" style=" text-decoration: none;" href="#Feedback">Consultant feedback</a></span></li>
+           
+        </ul>
+    </div>
+    <div class="socials-menu">
+        <ul>
+            <li style="background-color: pink; font-size: 20px; font-weight: bold;"><span>Talk To Us</span></li>
+            <li><img style="width:35px; height:35px" src="@Url.Content("~/images/review.png")">&nbsp;<span><a class="hover-a" style="text-decoration: none;" href="#Experience">Share your experience</a></span></li>
+            <ul style="list-style:none; padding:0; margin:0;">
+                <li style="margin-bottom:10px;">
+                    <a href="https://accounts.google.com/" target="_blank" style="display:flex; align-items:center; text-decoration:none; color:inherit;">
+                        <img style="width:35px; height:35px" src="@Url.Content("~/images/email.png")" />
+                        <span style="margin-left:8px;">Email</span>
+                    </a>
+                </li>
+
+                <li style="margin-bottom:10px;">
+                    <a href="https://www.instagram.com/accounts/login/" target="_blank" style="display:flex; align-items:center; text-decoration:none; color:inherit;">
+                        <img style="width:35px; height:35px" src="@Url.Content("~/images/instagram.png")" />
+                        <span style="margin-left:8px;">Instagram</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://web.whatsapp.com/" target="_blank" style="display:flex; align-items:center; text-decoration:none; color:inherit;">
+                        <img style="width:35px; height:35px" src="@Url.Content("~/images/whatsapp.png")" />
+                        <span style="margin-left:8px;">WhatsApp</span>
+                    </a>
+                </li>
+            </ul>
+
+
+        </ul>
+    </div>
+    @{
+        var userName = Context.Session.GetString("UserName");
+        var userUsername = Context.Session.GetString("UserUsername");
+        var userSpecialization = Context.Session.GetString("UserSpecialization");
+    }
+    <div class="panel-container">
+        <div class="header">
+            <div class="nav">
+                <div class="user"><h3 style="margin-top:10px; margin-right: 10px; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:14px;">
+                        Welcome, @userName
+                    </h3>
+                    <a asp-controller="StudentDashboard" asp-action="MyQuotations" style="text-decoration: none;"><img style="margin-right: 10px; width:30px; height:30px;" src="@Url.Content("~/images/user.png")" alt="Messages" /></a>
+
+                    <!-- MESSAGE LIST-->
+                    <a asp-controller="Chat" asp-action="Chat" style="text-decoration: none;"><img style="margin-right: 10px; width:30px; height:30px;" src="@Url.Content("~/images/messages.png")" alt="Messages" /></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <form id="searchForm" style="justify-content: center; align-items: center; display: flex; flex-direction: column;">
+        <div class="search-ai">
+            <input id="searchInput" name="search" style="text-align: center;" type="text" class="search-text" placeholder="How can I help you today?">
+            <button type="submit" class="search-button">
+                <img src="@Url.Content("~/images/chatbot.png")" alt="Search">
+            </button>
+        </div>
+    </form>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const links = document.querySelectorAll('.side-menu a, .socials-menu a');
+            const sections = document.querySelectorAll('main section');
+
+            function showSection(id) {
+                sections.forEach(section => {
+                    section.hidden = section.id !== id;
+                });
+            }
+
+            links.forEach(link => {
+                link.addEventListener('click', (event) => {
+                    event.preventDefault();
+                    const targetId = link.getAttribute('href').substring(1);
+                    showSection(targetId);
+                });
+            });
+
+            // Default section
+            showSection("Default");
+
+            // Handle search
+            const searchForm = document.getElementById('searchForm');
+            const searchInput = document.getElementById('searchInput');
+
+            searchForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const query = searchInput.value.trim().toLowerCase();
+
+                if (!query) return;
+
+                if (query.includes('quotation') || query.includes('quote') || query.includes('consulting')) {
+                    showSection('Quotation');
+                } else if (query.includes('submit') || query.includes('upload') || query.includes('evaluation')) {
+                    showSection('Submit');
+                } else if (query.includes('status') || query.includes('progress')) {
+                    showSection('Status');
+                } else if (query.includes('feedback') || query.includes('comment') || query.includes('review')) {
+                    showSection('Feedback');
+                } else {
+                    alert('No matching section found. Try "quotation", "submit", "status", or "feedback".');
+                }
+
+                searchInput.value = '';
+            });
+        });
+    </script>
+    <main class="content-area">
+        <!-- DEFAULT -->
+        <section id="Default" class="content-section">
+            <div style="margin-top: 20px; width: 800px; border:none;" class="submitted">
+                <img class="half-image-student">
+            </div>
+        </section>
+
+        <!-- REQUEST A QUOTATION -->
+        <section id="Quotation" class="content-section" hidden>
+            <form asp-action="Quotation" method="post" class="user-data-form-box-request">
+                <h3 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:30px; color:white;">Request a quotation</h3>
+                <div class="text-field">
+                    <input name="university" type="text" required>
+                    <span class="span"></span>
+                    <label>University/College</label>
+                </div>
+                <div class="text-field">
+                    <input name="department" type="text" required>
+                    <span class="span"></span>
+                    <label>Department/Faculty</label>
+                </div>
+                <div class="text-field">
+                    <input name="qualification" type="text" required>
+                    <span class="span"></span>
+                    <label>Qualification (certificate, diploma, degree etc.)</label>
+                </div>
+                <div class="text-field">
+                    <input name="researcharea" type="text" required>
+                    <span class="span"></span>
+                    <label>Research area (e.g. machine learning)</label>
+                </div>
+                <div class="radio-wrapper">
+                    <div class="radio-title">Reason for research consultation</div>
+                    <div class="radio-box">
+                        <input type="radio" name="Reason" id="option-1" value="Find research materials/resources">
+                        <input type="radio" name="Reason" id="option-2" value="Research topic development">
+                        <input type="radio" name="Reason" id="option-3" value="Research strategies development">
+                        <input type="radio" name="Reason" id="option-4" value="Software and tools support">
+
+                        <label for="option-1" class="option-1">
+                            <div class="radio-dot"></div>
+                            <div class="radio-text">Find research materials/resources</div>
+                        </label>
+                        <label for="option-2" class="option-2">
+                            <div class="radio-dot"></div>
+                            <div class="radio-text">Research topic development</div>
+                        </label>
+                        <label for="option-3" class="option-3">
+                            <div class="radio-dot"></div>
+                            <div class="radio-text">Research strategies development</div>
+                        </label>
+                        <label for="option-4" class="option-4">
+                            <div class="radio-dot"></div>
+                            <div class="radio-text">Software and tools support</div>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="text-field">
+                    <input name="description" type="text" required>
+                    <span class="span"></span>
+                    <label>Description (e.g. get clarification on research guidelines)</label>
+                </div>
+                <input id="login-button" type="submit" value="Request">
+            </form>
+        </section>
+
+        <!-- SUBMIT A DOCUMENT -->
+        <section id="Submit" class="content-section" hidden>
+            <form asp-action="Submit" method="post" class="user-data-form-box-submit" enctype="multipart/form-data">
+                <h3 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:30px; color:white;">Submit a research paper for evaluation</h3>
+                <div class="text-field">
+                    <input name="university" type="text" required>
+                    <span class="span"></span>
+                    <label>University/College</label>
+                </div>
+                <div class="text-field">
+                    <input name="department" type="text" required>
+                    <span class="span"></span>
+                    <label>Department/Faculty</label>
+                </div>
+                <div class="text-field">
+                    <input name="qualification" type="text" required>
+                    <span class="span"></span>
+                    <label>Qualification (certificate, diploma, degree etc.)</label>
+                </div>
+                <div class="text-field">
+                    <input name="researcharea" type="text" required>
+                    <span class="span"></span>
+                    <label>Research area (e.g. machine learning)</label>
+                </div>
+                <div class="radio-wrapper">
+                    <div class="radio-title">Reason for research paper evaluation</div>
+                    <div class="radio-box">
+                        <input type="radio" name="Reason" id="option-5" value="Language and grammar analysis">
+                        <input type="radio" name="Reason" id="option-6" value="Data and methodology analysis">
+                        <input type="radio" name="Reason" id="option-7" value="Validity and credibility analysis">
+                        <input type="radio" name="Reason" id="option-8" value="Quality assessment">
+                        <label for="option-5" class="option-5">
+                            <div class="radio-dot"></div>
+                            <div class="radio-text">Language and grammar assessment</div>
+                        </label>
+                        <label for="option-6" class="option-6">
+                            <div class="radio-dot"></div>
+                            <div class="radio-text">Data and methodology assessment</div>
+                        </label>
+                        <label for="option-7" class="option-7">
+                            <div class="radio-dot"></div>
+                            <div class="radio-text">Validity and credibility assessment</div>
+                        </label>
+                        <label for="option-8" class="option-8">
+                            <div class="radio-dot"></div>
+                            <div class="radio-text">Quality assessment</div>
+                        </label>
+                    </div>
+                </div>
+                <div style="margin-top:10px;" class="radio-wrapper">
+                    <div class="radio-title">Urgency</div>
+                    <div class="radio-box">
+                        <input type="radio" name="Urgency" id="option-9" value="Low">
+                        <input type="radio" name="Urgency" id="option-10" value="Medium">
+                        <input type="radio" name="Urgency" id="option-11" value="High">
+                        <label for="option-9" class="option-9">
+                            <div class="radio-dot"></div>
+                            <div class="radio-text">Low</div>
+                        </label>
+                        <label for="option-10" class="option-10">
+                            <div class="radio-dot"></div>
+                            <div class="radio-text">Medium</div>
+                        </label>
+                        <label for="option-11" class="option-11">
+                            <div class="radio-dot"></div>
+                            <div class="radio-text">High</div>
+                        </label>
+                    </div>
+                </div>
+                <div class="text-field">
+                    <input name="description" type="text" required>
+                    <span class="span"></span>
+                    <label>Description (e.g. evaluate if my research methods are appropriate)</label>
+                </div>
+                <input style="margin-top:20px; color: white;" type="file" name="uploadedFile" accept=".pdf,.doc,.docx" />
+                <input id="login-button" type="submit" value="Submit">
+            </form>
+
+        </section>
+
+        <!-- SUBMITTED DOCUMENTS STATUS -->
+        <section id="Status" class="content-section" hidden>
+            <h3 style="margin-top: 20px; font-size: 15px; color:white; font-family: Roboto;">Awaiting payment - payment not received for research paper evaluation.</h3>
+            <h3 style="font-size: 15px; color:white; font-family: Roboto;">In progress - research paper was received and is in the queue for evaluation.</h3>
+            <h3 style="font-size: 15px; color:white; font-family: Roboto;">Feedback available - navigate to 'Consultant feedback'.</h3>
+            <div style="margin-top:10px;" class="research-paper-status">
+                @if (Model != null && Model.Any())
+                {
+                    @foreach (var submission in Model)
+                    {
+                        <div>
+                            <h3 class="paper-name">@submission.University - @submission.ResearchArea</h3>
+                            <h3 class="paper-status">@(submission.Status ?? "Unknown")</h3>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <p style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size: 15px; color:white;">No submissions found.</p>
+                }
+            </div>
+        </section>
+
+        <!-- CONSULTANT FEEDBACK --> 
+
+        <!-- CONSULTANT FEEDBACK -->
+        <section id="Feedback" class="content-section" hidden>
+            <h3 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:30px; color:white; margin-bottom: 20px;">
+                Consultant Feedback
+            </h3>
+
+            @if (ViewBag.Notification != null)
+            {
+                <div style="background:#28a745; color:#fff; padding:12px 20px; border-radius:8px; margin-bottom:20px; text-align:center; font-weight:bold; font-size:16px;">
+                    @ViewBag.Notification
+                </div>
+            }
+
+            @if (Model != null && Model.Any())
+            {
+                <div style="display: grid; gap: 20px;">
+                    @foreach (var submission in Model)
+                    {
+                        <div style="background: #2a2a2a; border-radius: 12px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                                <h4 style="color: #4ade80; margin:0; font-size:18px;">
+                                    @submission.University - @submission.ResearchArea
+                                </h4>
+                               @*  <small style="color: #aaa;">ID: @submission.Id</small> *@
+                            </div>
+
+                            @if (submission.Evaluations != null && submission.Evaluations.Any())
+                            {
+                                @foreach (var eval in submission.Evaluations)
+                                {
+                                    <div style="background: rgba(255,255,255,0.05); border-radius: 10px; padding: 16px; margin-top: 12px; border-left: 4px solid #4ade80;">
+                                        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+                                            <img src="~/images/user.png" alt="Consultant" style="width:42px; height:42px; border-radius:50%; border:2px solid #4ade80;" />
+                                            <div>
+                                                <strong style="color:#4ade80; font-size:16px;">
+                                                    @(string.IsNullOrWhiteSpace(eval.ConsultantName) ? "Consultant" : eval.ConsultantName)
+                                                </strong>
+                                                <div style="color:#aaa; font-size:13px;">
+                                                    Evaluated on @eval.SubmittedAt.ToString("dd MMM yyyy, HH:mm")
+                                                </div>
+                                            </div>
+                                            <div style="margin-left: auto; text-align: right;">
+                                                <div style="color:#ffd700; font-size:20px;">
+                                                    @("★★★★★".Substring(0, eval.Rating))@("☆☆☆☆☆".Substring(0, 5 - eval.Rating))
+                                                </div>
+                                                @if (!string.IsNullOrEmpty(eval.Mark))
+                                                {
+                                                    <strong style="color:#fff;">@eval.Mark</strong>
+                                                }
+                                            </div>
+                                        </div>
+
+                                        @if (!string.IsNullOrWhiteSpace(eval.Feedback))
+                                        {
+                                            <p style="margin:12px 0; color:#ddd; line-height:1.6;">
+                                                <strong>Feedback:</strong> @eval.Feedback
+                                            </p>
+                                        }
+
+                                        @if (!string.IsNullOrEmpty(eval.FileUrl))
+                                        {
+                                            <div style="margin-top:15px;">
+                                                <a href="@Url.Content(eval.FileUrl)" target="_blank"
+                                                   style="display:inline-block; padding:10px 18px; background:#007bff; color:white; border-radius:6px; text-decoration:none; font-weight:600;">
+                                                    Download Evaluated Document
+                                                </a>
+
+                                                @if (eval.FileUrl.EndsWith(".pdf", StringComparison.OrdinalIgnoreCase))
+                                                {
+                                                    <div style="margin-top:15px; border:1px solid #444; border-radius:8px; overflow:hidden;">
+                                                        <iframe src="@Url.Content(eval.FileUrl)" style="width:100%; height:600px; border:none;"></iframe>
+                                                    </div>
+                                                }
+                                            </div>
+                                        }
+                                        else
+                                        {
+                                            <p style="color:#ff9800; font-style:italic; margin-top:10px;">
+                                                No corrected document was uploaded.
+                                            </p>
+                                        }
+                                    </div>
+                                }
+                            }
+                            else
+                            {
+                                <p style="color:#aaa; font-style:italic;">No feedback yet. Your submission is being reviewed.</p>
+                            }
+                        </div>
+                    }
+                </div>
+            }
+            else
+            {
+                <div style="text-align:center; padding:40px; color:#999;">
+                    <img src="~/images/feedback-empty.png" alt="No feedback" style="width:80px; opacity:0.5; margin-bottom:20px;" />
+                    <p style="font-size:18px;">No feedback available yet.</p>
+                    <p>Once your consultant reviews your paper, their feedback will appear here.</p>
+                </div>
+            }
+        </section>
+
+        @* <section id="Feedback" class="content-section" hidden>
+            <h3 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:30px; color:white;">Consultant feedback</h3>
+            @if (ViewBag.Notification != null)
+            {
+                <div style="
+            background:#28a745;
+            color:#fff;
+            padding:10px 15px;
+            border-radius:6px;
+            margin-bottom:12px;
+            text-align:center;
+            font-weight:bold;">
+                    @ViewBag.Notification
+                </div>
+            }
+            @if (ViewBag.ErrorMessage != null)
+            {
+                <p class="error-message">@ViewBag.ErrorMessage</p>
+            }
+            @if (ViewBag.SuccessMessage != null)
+            {
+                <p style="color:green;">@ViewBag.SuccessMessage</p>
+            }
+            @if (Model != null && Model.Any())
+            {
+                <div class="feedback-container">
+                    @foreach (var submission in Model)
+                    {
+                        <div class="submission-feedback">
+                            <h3 style="color:#fff;">@submission.University - @submission.ResearchArea (Submission ID: @submission.Id)</h3>
+                            <ul>
+                                @foreach (var eval in submission.Evaluations)
+                                {
+                                    <li style="color:white; margin-bottom:15px;">
+                                        <strong>Feedback:</strong> @eval.Feedback <br />
+                                        <strong>Rating:</strong> @eval.Rating <br />
+                                        <strong>File URL (Debug):</strong> @eval.FileUrl <br />
+                                        <strong>Consultant ID (Debug):</strong> @eval.ConsultantId <br />
+                                        <strong>Submitted at:</strong> @eval.SubmittedAt.ToString("yyyy-MM-dd HH:mm") UTC <br />
+                                        @if (!string.IsNullOrEmpty(eval.FileUrl))
+                                        {
+                                            <div style="margin-top:10px;">
+                                                <a href="@Url.Content(eval.FileUrl)" target="_blank"
+                                                   style="display:inline-block; padding:0.4em 0.8em; background-color:#007bff; color:#fff; border-radius:5px; text-decoration:none;">
+                                                    📄 Download Evaluated Document
+                                                </a>
+                                            </div>
+                                            @if (eval.FileUrl.EndsWith(".pdf", StringComparison.OrdinalIgnoreCase))
+                                            {
+                                                <div class="document-preview">
+                                                    <h4 style="color:white;">Preview:</h4>
+                                                    <iframe src="@Url.Content(eval.FileUrl)" title="Evaluated Document Preview"></iframe>
+                                                </div>
+                                            }
+                                            else
+                                            {
+                                                <p style="color:yellow;">Preview not available for this file type. Please download to view.</p>
+                                            }
+                                        }
+                                        else
+                                        {
+                                            <p class="no-file">No evaluated document available.</p>
+                                        }
+                                    </li>
+                                }
+                            </ul>
+                        </div>
+                    }
+                </div>
+            }
+            else
+            {
+                <p style="font-size: 15px; color:white; font-family: Roboto;">No evaluations available. Please submit a research paper or reach out to support if you believe there is an error.</p>
+            }
+        </section>  *@
+
+        @* EMAIL CONSULTANT*@
+        <section id="Email" class="content-section" hidden>
+            <form asp-action="Email" style="height: 220px" method="post" class="user-data-form-box-request">
+                <div class="text-field">
+                    <input name="review-title" type="text" required>
+                    <span class="span"></span>
+                    <label>Email subject</label>
+                </div>
+                <div class="text-field">
+                    <input name="review-text" type="text" required>
+                    <span class="span"></span>
+                    <label>Write your message here</label>
+                </div>
+                <input type="submit" value="Send">
+            </form>
+        </section>
+
+        @* RATE CONSULTANT*@
+        <section id="Rate" class="content-section" hidden>
+            <form asp-action="Rate" style="height: 220px" method="post" class="user-data-form-box-request">
+                <div class="text-field">
+                    <input name="review-title" type="text" required>
+                    <span class="span"></span>
+                    <label>Review  title</label>
+                </div>
+                <div class="text-field">
+                    <input name="review-text" type="text" required>
+                    <span class="span"></span>
+                    <label>Write your comments here</label>
+                </div>
+                <a href="/StudentDashboard/StudentDashboard" class="btn btn-secondary mt-3">Back to Dashboard</a>
+            </form>
+        </section>
+
+        @* SHARE YOUR EXPERIENCE*@
+        <section id="Experience" class="content-section" hidden>
+            <form asp-action="Experience" style="height: 220px" method="post" class="user-data-form-box-request">
+                <div class="text-field">
+                    <input name="review-title" type="text" required>
+                    <span class="span"></span>
+                    <label>Review title</label>
+                </div>
+                <div class="text-field">
+                    <input name="review-text" type="text" required>
+                    <span class="span"></span>
+                    <label>Write your comments here</label>
+                </div>
+                <a href="/StudentDashboard/StudentDashboard" class="btn btn-secondary mt-3">Back to Dashboard</a>
+            </form>
+        </section>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const links = document.querySelectorAll('.side-menu a, .socials-menu a');
+            const sections = document.querySelectorAll('main section');
+
+            function showSection(id) {
+                sections.forEach(section => {
+                    section.hidden = section.id !== id;
+                });
+            }
+
+            links.forEach(link => {
+                link.addEventListener('click', (event) => {
+                    event.preventDefault();
+                    const targetId = link.getAttribute('href').substring(1);
+                    showSection(targetId);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

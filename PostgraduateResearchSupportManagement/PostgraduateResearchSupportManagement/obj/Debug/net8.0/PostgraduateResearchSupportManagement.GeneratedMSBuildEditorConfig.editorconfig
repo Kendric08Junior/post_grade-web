@@ -1,0 +1,129 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = PostgraduateResearchSupportManagement
+build_property.RootNamespace = PostgraduateResearchSupportManagement
+build_property.ProjectDir = C:\Users\goits\OneDrive\Desktop\Will\PostgraduateResearchSupportManagement\PostgraduateResearchSupportManagement\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\goits\OneDrive\Desktop\Will\PostgraduateResearchSupportManagement\PostgraduateResearchSupportManagement
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Admin/AdminDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQWRtaW5EYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Admin/CreateConsultant.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQ3JlYXRlQ29uc3VsdGFudC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Admin/ViewQuotations.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cVmlld1F1b3RhdGlvbnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Chat/Chat.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hhdFxDaGF0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Chat/ConsultantChatHub.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hhdFxDb25zdWx0YW50Q2hhdEh1Yi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Chat/_ChatRoom.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hhdFxfQ2hhdFJvb20uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/ConsultantDashboard/ConsultantDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29uc3VsdGFudERhc2hib2FyZFxDb25zdWx0YW50RGFzaGJvYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Home/AboutUs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBYm91dFVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Home/ContactUs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb250YWN0VXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Home/MainHome.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxNYWluSG9tZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Home/MainLogin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxNYWluTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Login/AdminLogin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cQWRtaW5Mb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Login/ConsultantLogin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cQ29uc3VsdGFudExvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Login/ForgotPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cRm9yZ290UGFzc3dvcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Login/StudentLogin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cU3R1ZGVudExvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Registration/ConsultantRegistration.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVnaXN0cmF0aW9uXENvbnN1bHRhbnRSZWdpc3RyYXRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Registration/StudentRegistration.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUmVnaXN0cmF0aW9uXFN0dWRlbnRSZWdpc3RyYXRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Shared/_LayoutNoFooter.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXROb0Zvb3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/StudentDashboard/MyQuotations.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudERhc2hib2FyZFxNeVF1b3RhdGlvbnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/StudentDashboard/StudentDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudERhc2hib2FyZFxTdHVkZW50RGFzaGJvYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/goits/OneDrive/Desktop/Will/PostgraduateResearchSupportManagement/PostgraduateResearchSupportManagement/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-p8412sae7t

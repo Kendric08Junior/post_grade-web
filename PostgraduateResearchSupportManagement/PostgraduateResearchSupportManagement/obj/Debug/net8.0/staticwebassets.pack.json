@@ -1,0 +1,605 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\PostgraduateResearchSupportManagement.bundle.scp.css",
+      "PackagePath": "staticwebassets\\PostgraduateResearchSupportManagement.s1iiuh7n2t.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\firebase-adminsdk.json",
+      "PackagePath": "staticwebassets\\firebase-adminsdk.json"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\Facility 1.jpg",
+      "PackagePath": "staticwebassets\\images\\Facility 1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\Facility 2.webp",
+      "PackagePath": "staticwebassets\\images\\Facility 2.webp"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\Facility 3.jpg",
+      "PackagePath": "staticwebassets\\images\\Facility 3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\adminlogin.png",
+      "PackagePath": "staticwebassets\\images\\adminlogin.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\consultantcollab.png",
+      "PackagePath": "staticwebassets\\images\\consultantcollab.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\consultantdashboard.png",
+      "PackagePath": "staticwebassets\\images\\consultantdashboard.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\consultantprogress.png",
+      "PackagePath": "staticwebassets\\images\\consultantprogress.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\consultantresource.png",
+      "PackagePath": "staticwebassets\\images\\consultantresource.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\documents.png",
+      "PackagePath": "staticwebassets\\images\\documents.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\download.png",
+      "PackagePath": "staticwebassets\\images\\download.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\email.png",
+      "PackagePath": "staticwebassets\\images\\email.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\evaluation.png",
+      "PackagePath": "staticwebassets\\images\\evaluation.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\explorefinancialsupport.png",
+      "PackagePath": "staticwebassets\\images\\explorefinancialsupport.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\explorescientist.png",
+      "PackagePath": "staticwebassets\\images\\explorescientist.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\explorestudents.png",
+      "PackagePath": "staticwebassets\\images\\explorestudents.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\facebook.png",
+      "PackagePath": "staticwebassets\\images\\facebook.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\feedback.png",
+      "PackagePath": "staticwebassets\\images\\feedback.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\home.png",
+      "PackagePath": "staticwebassets\\images\\home.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\instagram.png",
+      "PackagePath": "staticwebassets\\images\\instagram.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\itumeleng.jpg",
+      "PackagePath": "staticwebassets\\images\\itumeleng.jpg"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\kana.jpg",
+      "PackagePath": "staticwebassets\\images\\kana.jpg"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\katapa.jpg",
+      "PackagePath": "staticwebassets\\images\\katapa.jpg"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\kenzo.jpg",
+      "PackagePath": "staticwebassets\\images\\kenzo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\learn-arrow.png",
+      "PackagePath": "staticwebassets\\images\\learn-arrow.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\left-arrow.png",
+      "PackagePath": "staticwebassets\\images\\left-arrow.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\library.png",
+      "PackagePath": "staticwebassets\\images\\library.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\logo.png",
+      "PackagePath": "staticwebassets\\images\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\logout.png",
+      "PackagePath": "staticwebassets\\images\\logout.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\messages.png",
+      "PackagePath": "staticwebassets\\images\\messages.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\notifications.png",
+      "PackagePath": "staticwebassets\\images\\notifications.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\quotation.png",
+      "PackagePath": "staticwebassets\\images\\quotation.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\review.png",
+      "PackagePath": "staticwebassets\\images\\review.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\right-arrow.png",
+      "PackagePath": "staticwebassets\\images\\right-arrow.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\studentdashboard.png",
+      "PackagePath": "staticwebassets\\images\\studentdashboard.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\studentlogin.png",
+      "PackagePath": "staticwebassets\\images\\studentlogin.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\user.png",
+      "PackagePath": "staticwebassets\\images\\user.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\view.png",
+      "PackagePath": "staticwebassets\\images\\view.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\images\\whatsapp.png",
+      "PackagePath": "staticwebassets\\images\\whatsapp.png"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\logo.ico",
+      "PackagePath": "staticwebassets\\logo.ico"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\0ccc845b-d805-4966-8343-015b51a6e462.pdf",
+      "PackagePath": "staticwebassets\\uploads\\0ccc845b-d805-4966-8343-015b51a6e462.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\15d39dcf-c74a-4ec7-aa0b-089c98cf3b99.pdf",
+      "PackagePath": "staticwebassets\\uploads\\15d39dcf-c74a-4ec7-aa0b-089c98cf3b99.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\15e0725f-2b65-4363-9928-4dcf5868aeb8.pdf",
+      "PackagePath": "staticwebassets\\uploads\\15e0725f-2b65-4363-9928-4dcf5868aeb8.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\188ea6b0-1d40-4b61-a83b-2b68be1dd0ee.pdf",
+      "PackagePath": "staticwebassets\\uploads\\188ea6b0-1d40-4b61-a83b-2b68be1dd0ee.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\1d24107d-d2c1-4291-8cbf-b18af97dd043.pdf",
+      "PackagePath": "staticwebassets\\uploads\\1d24107d-d2c1-4291-8cbf-b18af97dd043.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\240edaaa-3da0-48e8-a9d8-3c741dc6d009.pdf",
+      "PackagePath": "staticwebassets\\uploads\\240edaaa-3da0-48e8-a9d8-3c741dc6d009.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\29f3da2c-dbbc-45c5-87a0-20258a57d09f.pdf",
+      "PackagePath": "staticwebassets\\uploads\\29f3da2c-dbbc-45c5-87a0-20258a57d09f.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\2aa541a8-0fb7-401d-a7fd-70f0346ac473.pdf",
+      "PackagePath": "staticwebassets\\uploads\\2aa541a8-0fb7-401d-a7fd-70f0346ac473.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\3c80c279-88ab-4350-99fe-8bd2b35af920.pdf",
+      "PackagePath": "staticwebassets\\uploads\\3c80c279-88ab-4350-99fe-8bd2b35af920.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\3eee70d1-026a-44ce-b89c-d17072ba84cc.pdf",
+      "PackagePath": "staticwebassets\\uploads\\3eee70d1-026a-44ce-b89c-d17072ba84cc.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\42ad577f-575a-483e-9a12-ade82ff6506c.pdf",
+      "PackagePath": "staticwebassets\\uploads\\42ad577f-575a-483e-9a12-ade82ff6506c.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\46eb5af7-957e-4847-afac-08de3fbb9601.pdf",
+      "PackagePath": "staticwebassets\\uploads\\46eb5af7-957e-4847-afac-08de3fbb9601.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\4de773b2-83d4-45e2-ab4d-283189033b55.pdf",
+      "PackagePath": "staticwebassets\\uploads\\4de773b2-83d4-45e2-ab4d-283189033b55.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\518d009d-761d-4937-b720-395f05fcde19.pdf",
+      "PackagePath": "staticwebassets\\uploads\\518d009d-761d-4937-b720-395f05fcde19.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\540ae230-f1e1-4897-9765-051b30b36ce7.pdf",
+      "PackagePath": "staticwebassets\\uploads\\540ae230-f1e1-4897-9765-051b30b36ce7.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\584a1540-c326-47f3-b473-76216dd0a8f1.pdf",
+      "PackagePath": "staticwebassets\\uploads\\584a1540-c326-47f3-b473-76216dd0a8f1.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\599fe527-1bbe-4e1e-b0e6-f8a1d74826a8.pdf",
+      "PackagePath": "staticwebassets\\uploads\\599fe527-1bbe-4e1e-b0e6-f8a1d74826a8.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\5bf338e5-7222-446c-9cf0-d3ee4362f790.pdf",
+      "PackagePath": "staticwebassets\\uploads\\5bf338e5-7222-446c-9cf0-d3ee4362f790.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\5e4c3aa3-84c5-4de7-badc-a6f5df29f202.pdf",
+      "PackagePath": "staticwebassets\\uploads\\5e4c3aa3-84c5-4de7-badc-a6f5df29f202.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\6b70a8df-5f7a-4a02-9bd6-5e8800b6fb96.docx",
+      "PackagePath": "staticwebassets\\uploads\\6b70a8df-5f7a-4a02-9bd6-5e8800b6fb96.docx"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\6bffb25e-f364-4d21-8dd7-a975c812d318.pdf",
+      "PackagePath": "staticwebassets\\uploads\\6bffb25e-f364-4d21-8dd7-a975c812d318.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\6e4adf80-4e40-4d28-b2b3-e7bb92bc678a.pdf",
+      "PackagePath": "staticwebassets\\uploads\\6e4adf80-4e40-4d28-b2b3-e7bb92bc678a.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\7374fa82-a454-4ad7-b999-786059143d44.pdf",
+      "PackagePath": "staticwebassets\\uploads\\7374fa82-a454-4ad7-b999-786059143d44.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\73f609cb-fd07-4742-9fd4-541068329d8f.docx",
+      "PackagePath": "staticwebassets\\uploads\\73f609cb-fd07-4742-9fd4-541068329d8f.docx"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\7544a12e-2688-4441-aed2-553b507e0332.pdf",
+      "PackagePath": "staticwebassets\\uploads\\7544a12e-2688-4441-aed2-553b507e0332.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\7ff3f443-92bb-4afd-b25f-7524637bc196.pdf",
+      "PackagePath": "staticwebassets\\uploads\\7ff3f443-92bb-4afd-b25f-7524637bc196.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\82ae354b-73b5-4472-84bd-ae28a40f63f3.pdf",
+      "PackagePath": "staticwebassets\\uploads\\82ae354b-73b5-4472-84bd-ae28a40f63f3.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\8720a136-8622-4d92-9d55-2f6ae75e3e11.pdf",
+      "PackagePath": "staticwebassets\\uploads\\8720a136-8622-4d92-9d55-2f6ae75e3e11.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\88edeef2-76fa-4a99-8f89-1b9b03cb76b0.pdf",
+      "PackagePath": "staticwebassets\\uploads\\88edeef2-76fa-4a99-8f89-1b9b03cb76b0.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\8bbfb4eb-4c6e-4925-a51a-4325f295073f.pdf",
+      "PackagePath": "staticwebassets\\uploads\\8bbfb4eb-4c6e-4925-a51a-4325f295073f.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\95c58d36-a367-4dc2-a143-1a75404d9393.pdf",
+      "PackagePath": "staticwebassets\\uploads\\95c58d36-a367-4dc2-a143-1a75404d9393.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\97b29440-45a8-4596-b99b-79de11bbbcdd.pdf",
+      "PackagePath": "staticwebassets\\uploads\\97b29440-45a8-4596-b99b-79de11bbbcdd.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\9b6a88d9-fb72-4cba-a0e8-5226820d7c10.pdf",
+      "PackagePath": "staticwebassets\\uploads\\9b6a88d9-fb72-4cba-a0e8-5226820d7c10.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\BADR5112Ea.pdf",
+      "PackagePath": "staticwebassets\\uploads\\BADR5112Ea.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\a3a8f1b6-276b-4119-9136-c08e824c9090.pdf",
+      "PackagePath": "staticwebassets\\uploads\\a3a8f1b6-276b-4119-9136-c08e824c9090.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\ad4c9b23-b9c1-4bd5-b048-39be7a7858d8.pdf",
+      "PackagePath": "staticwebassets\\uploads\\ad4c9b23-b9c1-4bd5-b048-39be7a7858d8.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\bb4c5f20-ae56-44db-8b2b-2fd3b79301a4.pdf",
+      "PackagePath": "staticwebassets\\uploads\\bb4c5f20-ae56-44db-8b2b-2fd3b79301a4.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\bc13e51d-83c5-4c6d-934f-eef35baf1c90.pdf",
+      "PackagePath": "staticwebassets\\uploads\\bc13e51d-83c5-4c6d-934f-eef35baf1c90.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\c1897939-1cd4-47b9-acf3-cb5825609173.pdf",
+      "PackagePath": "staticwebassets\\uploads\\c1897939-1cd4-47b9-acf3-cb5825609173.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\c4d5d3b9-1f28-43b4-942e-be3d249f05b6.pdf",
+      "PackagePath": "staticwebassets\\uploads\\c4d5d3b9-1f28-43b4-942e-be3d249f05b6.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\d03501f6-9cff-46ef-a10f-4ccc215d4514.pdf",
+      "PackagePath": "staticwebassets\\uploads\\d03501f6-9cff-46ef-a10f-4ccc215d4514.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\d41481c7-6167-4a7e-8fd6-baa446e06257.pdf",
+      "PackagePath": "staticwebassets\\uploads\\d41481c7-6167-4a7e-8fd6-baa446e06257.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\dd9b71d2-d9e1-46e7-8fd2-650706717c97.pdf",
+      "PackagePath": "staticwebassets\\uploads\\dd9b71d2-d9e1-46e7-8fd2-650706717c97.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\dee45b5f-9634-4110-a015-3b22e2772087.pdf",
+      "PackagePath": "staticwebassets\\uploads\\dee45b5f-9634-4110-a015-3b22e2772087.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\f3589ddf-cb89-4c01-b1ae-b195a6633014.pdf",
+      "PackagePath": "staticwebassets\\uploads\\f3589ddf-cb89-4c01-b1ae-b195a6633014.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\fb65f9f5-1b70-483c-8bcb-a087a2f81c7b.pdf",
+      "PackagePath": "staticwebassets\\uploads\\fb65f9f5-1b70-483c-8bcb-a087a2f81c7b.pdf"
+    },
+    {
+      "Id": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\uploads\\fb6f6711-f069-497a-baaa-e38db298100e.docx",
+      "PackagePath": "staticwebassets\\uploads\\fb6f6711-f069-497a-baaa-e38db298100e.docx"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.PostgraduateResearchSupportManagement.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.PostgraduateResearchSupportManagement.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.PostgraduateResearchSupportManagement.props",
+      "PackagePath": "build\\PostgraduateResearchSupportManagement.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.PostgraduateResearchSupportManagement.props",
+      "PackagePath": "buildMultiTargeting\\PostgraduateResearchSupportManagement.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.PostgraduateResearchSupportManagement.props",
+      "PackagePath": "buildTransitive\\PostgraduateResearchSupportManagement.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

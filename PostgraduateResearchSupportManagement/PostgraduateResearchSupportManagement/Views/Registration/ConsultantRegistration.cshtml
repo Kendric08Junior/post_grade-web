@@ -1,0 +1,112 @@
+﻿@model PostgraduateResearchSupportManagement.Models.Consultant.ConRegisterModel
+@{
+    ViewData["Title"] = "REGISTRATION | CONSULTANT";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="logo">
+        <img style="width:60px; height:60px;" src="@Url.Content("~/images/logo.png")" alt="Logo" />
+    </div>
+
+    <nav>
+        <ul class="ul">
+            <li class="li"><a href="#" style="font-size: 20px;">POSTGRADUATE RESEARCH SUPPORT MANAGEMENT</a></li>
+            <li class="li" style="margin-left:200px"><a href="/Home/MainHome" class="hover-nav">HOME</a></li>
+            <li class="li" style="margin-left:30px"><a href="/Home/AboutUs" class="hover-nav">ABOUT US</a></li>
+            <li class="li" style="margin-left:30px"><a href="/Home/ContactUs" class="hover-nav">CONTACT US</a></li>
+            <li class="li" style="margin-left:30px"><a href="/Home/MainLogin" class="hover-nav">LOGIN | REGISTER</a></li>
+        </ul>
+    </nav>
+
+    <div class="splitlogin">
+        <div class="left-register">
+            <h3 style="margin-top:50px; font-size:50px; font-family:'Times New Roman'; margin-left:70px;">Hello,</h3>
+            <h3 style="font-size:50px; font-family:'Times New Roman'; margin-left:70px;">welcome.</h3>
+            <p style="margin-top:30px; margin-left:70px;">
+                Register as a consultant to provide expert feedback
+                <br />and support to postgraduate students.
+                <br />Join our platform to share your expertise and
+                <br />contribute to academic excellence.
+            </p>
+        </div>
+
+        <div class="right-register">
+            <form style="height: 650px" method="post" asp-action="ConsultantRegistration" asp-controller="Registration" class="login-box">
+                @Html.AntiForgeryToken()
+                <h3 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:30px; color:white;">Consultant Registration</h3>
+
+                @if (!ViewData.ModelState.IsValid)
+                {
+                    <div style="color:red; margin-bottom:10px;">
+                        @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                        {
+                            <p>@error.ErrorMessage</p>
+                        }
+                    </div>
+                }
+
+                <div class="text-field">
+                    <input asp-for="Name"  required />
+                    <span class="span"></span>
+                    <label>Name</label>
+                </div>
+
+                <div class="text-field">
+                    <input asp-for="Surname"  required />
+                    <span class="span"></span>
+                    <label>Surname</label>
+                </div>
+
+                <div class="text-field">
+                    <input asp-for="Email" type="email" required />
+                    <span class="span"></span>
+                    <label>Email</label>
+                </div>
+
+                <div class="text-field">
+                    <input asp-for="Username" required />
+                    <span class="span"></span>
+                    <label>Username</label>
+                </div>
+
+                <div class="text-field">
+                    <input asp-for="Password" type="password" required />
+                    <span class="span"></span>
+                    <label>Password</label>
+                </div>
+
+                <div class="text-field">
+                    <input asp-for="Specialization" required />
+                    <span class="span"></span>
+                    <label>Specialization</label>
+                </div>
+
+                <p style="font-size:12px; color: white">
+                    A bachelor's degree in any field is required, along with practical experience
+                    <br>in research and analysis. Please attach CV below.
+                </p>
+                <input style="margin-top:20px; color: white;" type="file" name="cv" accept=".pdf,.doc,.docx" />
+
+                <input id="login-button" type="submit" value="REGISTER" />
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const inputs = document.querySelectorAll('.text-field input');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => input.parentNode.classList.add('focus'));
+            input.addEventListener('blur', () => {
+                if (input.value === '') input.parentNode.classList.remove('focus');
+            });
+        });
+    </script>
+</body>
+</html>

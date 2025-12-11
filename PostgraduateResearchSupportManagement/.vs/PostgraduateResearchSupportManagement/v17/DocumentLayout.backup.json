@@ -1,0 +1,585 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\registration\\studentregistration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\registration\\studentregistration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\studentdashboard\\studentdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\studentdashboard\\studentdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\home\\contactus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\home\\contactus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\home\\mainhome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\home\\mainhome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\home\\mainlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\home\\mainlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\studentdashboard\\myquotations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\studentdashboard\\myquotations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\login\\adminlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\login\\adminlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\controllers\\studentdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\controllers\\studentdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\controllers\\consultantdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\controllers\\consultantdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\login\\studentlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\login\\studentlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\login\\consultantlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\login\\consultantlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\models\\forgotpasswordmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\models\\forgotpasswordmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\models\\evaluation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\models\\evaluation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\models\\errormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\models\\errormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\models\\student\\studentsregistermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\models\\student\\studentsregistermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\models\\student\\studentsloginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\models\\student\\studentsloginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\admin\\viewquotations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\admin\\viewquotations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\admin\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\admin\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\chat\\chat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\chat\\chat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\chat\\consultantchathub.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\chat\\consultantchathub.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\chat\\_chatroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\chat\\_chatroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\consultantdashboard\\consultantdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\consultantdashboard\\consultantdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\models\\submit\\documentsubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\models\\submit\\documentsubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|c:\\users\\goits\\onedrive\\desktop\\will\\postgraduateresearchsupportmanagement\\postgraduateresearchsupportmanagement\\views\\registration\\consultantregistration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CFB310E1-CF9F-46B1-91DB-F42FB803905F}|PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement.csproj|solutionrelative:postgraduateresearchsupportmanagement\\views\\registration\\consultantregistration.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:42:27.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Program.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Program.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAC0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:29:48.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactUs.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Home\\ContactUs.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Home\\ContactUs.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Home\\ContactUs.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Home\\ContactUs.cshtml",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAmwGsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T06:11:12.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MyQuotations.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\StudentDashboard\\MyQuotations.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\StudentDashboard\\MyQuotations.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\StudentDashboard\\MyQuotations.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\StudentDashboard\\MyQuotations.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T16:41:31.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\StudentDashboard\\StudentDashboard.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\StudentDashboard\\StudentDashboard.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\StudentDashboard\\StudentDashboard.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\StudentDashboard\\StudentDashboard.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAABwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T08:58:13.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentRegistration.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Registration\\StudentRegistration.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Registration\\StudentRegistration.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Registration\\StudentRegistration.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Registration\\StudentRegistration.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T09:24:27.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Login\\AdminLogin.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Login\\AdminLogin.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Login\\AdminLogin.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Login\\AdminLogin.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T18:06:56.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Home\\MainLogin.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Home\\MainLogin.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Home\\MainLogin.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Home\\MainLogin.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAmwDkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T09:23:27.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConsultantLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Login\\ConsultantLogin.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Login\\ConsultantLogin.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Login\\ConsultantLogin.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Login\\ConsultantLogin.cshtml",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAHIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T09:26:29.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainHome.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Home\\MainHome.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Home\\MainHome.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Home\\MainHome.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Home\\MainHome.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T09:23:38.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAkwJUAAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:22:39.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentDashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\StudentDashboardController.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Controllers\\StudentDashboardController.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\StudentDashboardController.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Controllers\\StudentDashboardController.cs",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAmwPQAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:21:58.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConsultantDashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\ConsultantDashboardController.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Controllers\\ConsultantDashboardController.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\ConsultantDashboardController.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Controllers\\ConsultantDashboardController.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAAANcBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:22:00.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Login\\StudentLogin.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Login\\StudentLogin.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Login\\StudentLogin.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Login\\StudentLogin.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwDAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T17:52:35.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StudentsRegisterModel.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\Student\\StudentsRegisterModel.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Models\\Student\\StudentsRegisterModel.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\Student\\StudentsRegisterModel.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Models\\Student\\StudentsRegisterModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:14:39.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T09:23:54.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAANMAAAAAAAAAAAAiwPcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T16:28:18.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:22:36.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAPIDAAAAAAAAAAAAAAcEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-13T08:07:49.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ErrorModel.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\ErrorModel.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Models\\ErrorModel.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\ErrorModel.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Models\\ErrorModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:14:41.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:14:42.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ForgotPasswordModel.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\ForgotPasswordModel.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Models\\ForgotPasswordModel.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\ForgotPasswordModel.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Models\\ForgotPasswordModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T18:14:43.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Controllers\\RegistrationController.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Controllers\\RegistrationController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:22:41.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Evaluation.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\Evaluation.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Models\\Evaluation.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\Evaluation.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Models\\Evaluation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:35:27.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Models\\ChatMessage.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\ChatMessage.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Models\\ChatMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T15:42:51.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "StudentsLoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\Student\\StudentsLoginModel.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Models\\Student\\StudentsLoginModel.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\Student\\StudentsLoginModel.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Models\\Student\\StudentsLoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:33:32.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AdminDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Admin\\AdminDashboard.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Admin\\AdminDashboard.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Admin\\AdminDashboard.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Admin\\AdminDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T09:29:19.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DocumentSubmission.cs",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\Submit\\DocumentSubmission.cs",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Models\\Submit\\DocumentSubmission.cs",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Models\\Submit\\DocumentSubmission.cs",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Models\\Submit\\DocumentSubmission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T11:33:46.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ViewQuotations.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Admin\\ViewQuotations.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Admin\\ViewQuotations.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Admin\\ViewQuotations.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Admin\\ViewQuotations.cshtml",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAwwHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T16:39:35.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ConsultantDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\ConsultantDashboard\\ConsultantDashboard.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\ConsultantDashboard\\ConsultantDashboard.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\ConsultantDashboard\\ConsultantDashboard.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\ConsultantDashboard\\ConsultantDashboard.cshtml",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAIYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T07:35:37.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ConsultantChatHub.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Chat\\ConsultantChatHub.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Chat\\ConsultantChatHub.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Chat\\ConsultantChatHub.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Chat\\ConsultantChatHub.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T14:00:07.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Chat.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Chat\\Chat.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Chat\\Chat.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Chat\\Chat.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Chat\\Chat.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:44:35.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ChatRoom.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Chat\\_ChatRoom.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Chat\\_ChatRoom.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Chat\\_ChatRoom.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Chat\\_ChatRoom.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAcwEYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T14:00:44.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ConsultantRegistration.cshtml",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Registration\\ConsultantRegistration.cshtml",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\Views\\Registration\\ConsultantRegistration.cshtml",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\Views\\Registration\\ConsultantRegistration.cshtml",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\Views\\Registration\\ConsultantRegistration.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T09:23:05.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "PostgraduateResearchSupportManagement\\appsettings.json",
+              "ToolTip": "C:\\Users\\goits\\OneDrive\\Desktop\\Will\\PostgraduateResearchSupportManagement\\PostgraduateResearchSupportManagement\\appsettings.json",
+              "RelativeToolTip": "PostgraduateResearchSupportManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-13T10:24:29.527Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

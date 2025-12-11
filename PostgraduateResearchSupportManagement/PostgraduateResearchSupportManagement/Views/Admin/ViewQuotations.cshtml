@@ -1,0 +1,120 @@
+﻿@{
+    ViewBag.Title = "Quotation Requests";
+    var quotations = ViewBag.Quotations as List<Dictionary<string, object>>;
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4 text-light display-6">📄 Quotation Requests</h2>
+
+    @if (quotations == null || !quotations.Any())
+    {
+        <div class="alert alert-warning text-center shadow-sm rounded">No quotations found.</div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="table table-dark table-hover table-bordered align-middle rounded overflow-hidden">
+                <thead class="bg-dark text-white">
+                    <tr class="text-uppercase text-center">
+                        <th>University</th>
+                        <th>Department</th>
+                        <th>Qualification</th>
+                        <th>Research Area</th>
+                        <th>Reason</th>
+                        <th>Description</th>
+                        <th>User ID</th>
+                        <th>Created At</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var q in quotations)
+                    {
+                        <tr>
+                            <td>@q.GetValueOrDefault("University")</td>
+                            <td>@q.GetValueOrDefault("Department")</td>
+                            <td>@q.GetValueOrDefault("Qualification")</td>
+                            <td>@q.GetValueOrDefault("ResearchArea")</td>
+                            <td>@q.GetValueOrDefault("Reason")</td>
+                            <td>@q.GetValueOrDefault("Description")</td>
+                            <td class="text-monospace small">@q.GetValueOrDefault("UserId")</td>
+                            <td>
+                                @{
+                                    if (q.TryGetValue("CreatedAt", out var createdAt) && createdAt is Google.Cloud.Firestore.Timestamp ts)
+                                    {
+                                        @ts.ToDateTime().ToLocalTime().ToString("dd MMM yyyy HH:mm")
+                                    }
+                                    else
+                                    {
+                                        @q.GetValueOrDefault("CreatedAt")
+                                    }
+                                }
+                            </td>
+                            <td class="text-center">
+                                <button type="button" class="btn btn-sm btn-outline-info" onclick="toggleForm('@q["Id"]')">
+                                    ✏️ Draft
+                                </button>
+                            </td>
+                        </tr>
+
+                        <!-- Draft Quotation Form -->
+                        <tr id="form-@q["Id"]" style="display:none;">
+                            <td colspan="9">
+                                <div class="bg-dark text-light p-4 rounded shadow-sm">
+                                    <form asp-action="DraftQuotation" asp-route-id="@q["Id"]" method="post">
+                                        @Html.AntiForgeryToken()
+                                        <div class="row g-3">
+                                            <div class="col-md-4">
+                                                <label class="form-label">Price</label>
+                                                <input type="text" name="price" placeholder="e.g. 700" required class="form-control" />
+                                            </div>
+                                            <div class="col-md-4">
+                                                <label class="form-label">Timeline</label>
+                                                <input type="text" name="timeline" placeholder="e.g. 1 month" required class="form-control" />
+                                            </div>
+                                            <div class="col-md-4">
+                                                <label class="form-label">Notes</label>
+                                                <textarea name="notes" placeholder="Add notes for student..." class="form-control"></textarea>
+                                            </div>
+                                        </div>
+                                        <div class="mt-3 text-end">
+                                            <button type="submit" class="btn btn-success">💾 Save Quotation</button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <!-- Quotation Response -->
+                        @if (q.ContainsKey("QuotationResponse"))
+                        {
+                            var response = q["QuotationResponse"] as Dictionary<string, object>;
+                            <tr class="bg-success bg-opacity-25 text-light">
+                                <td colspan="9">
+                                    <div class="p-3 rounded border border-success">
+                                        <strong class="text-success">✅ Quotation Sent</strong><br />
+                                        <span class="fw-bold">Price:</span> @response?["Price"]<br />
+                                        <span class="fw-bold">Timeline:</span> @response?["Timeline"]<br />
+                                        <span class="fw-bold">Notes:</span> @response?["Notes"]<br />
+                                        <span class="fw-bold">Status:</span> @response?["Status"]
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+
+    <div class="mt-4 text-end">
+        <a href="/admin/dashboard" class="btn btn-outline-light">⬅️ Back to Dashboard</a>
+    </div>
+</div>
+
+<script>
+    function toggleForm(id) {
+        const row = document.getElementById(`form-${id}`);
+        row.style.display = (row.style.display === "none") ? "table-row" : "none";
+    }
+</script>

@@ -1,0 +1,55 @@
+﻿@{
+    ViewBag.Title = "My Quotations";
+    var quotations = ViewBag.Quotations as List<Dictionary<string, object>>;
+}
+
+<h2>My Quotations</h2>
+
+@if (quotations == null || !quotations.Any())
+{
+    <div class="alert alert-info">No quotations found.</div>
+}
+else
+{
+    <table border="1" cellpadding="8" cellspacing="0" style="width:100%; text-align:left; background:#fff; color:#000;">
+        <thead style="background:#444; color:#fff;">
+            <tr>
+                <th>University</th>
+                <th>Department</th>
+                <th>Qualification</th>
+                <th>Research Area</th>
+                <th>Reason</th>
+                <th>Description</th>
+                <th>Quotation Price</th>
+                <th>Timeline</th>
+                <th>Notes</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var q in quotations)
+            {
+                // Try to read the nested QuotationResponse map
+                var hasResponse = q.ContainsKey("QuotationResponse");
+                var response = hasResponse ? q["QuotationResponse"] as Dictionary<string, object> : null;
+
+                <tr>
+                    <td>@q.GetValueOrDefault("University", "")</td>
+                    <td>@q.GetValueOrDefault("Department", "")</td>
+                    <td>@q.GetValueOrDefault("Qualification", "")</td>
+                    <td>@q.GetValueOrDefault("ResearchArea", "")</td>
+                    <td>@q.GetValueOrDefault("Reason", "")</td>
+                    <td>@q.GetValueOrDefault("Description", "")</td>
+                    <td>@(response != null ? response.GetValueOrDefault("Price", "—") : "—")</td>
+                    <td>@(response != null ? response.GetValueOrDefault("Timeline", "—") : "—")</td>
+                    <td>@(response != null ? response.GetValueOrDefault("Notes", "—") : "—")</td>
+                    <td style="color:@((response != null && response.ContainsKey("Status") && response["Status"].ToString() == "Drafted") ? "orange" : "gray")">
+                        @(response != null ? response.GetValueOrDefault("Status", "Pending") : "Pending")
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<a href="/StudentDashboard/StudentDashboard" class="btn btn-secondary mt-3">Back to Dashboard</a>

@@ -1,0 +1,139 @@
+﻿@model PostgraduateResearchSupportManagement.Models.Student.StudentsLoginModel
+@{
+    ViewData["Title"] = "LOGIN | STUDENT";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+    <style>
+        .text-field {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+            .text-field input {
+                width: 100%;
+                padding: 12px 10px;
+                background: transparent;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+                color: white;
+                font-size: 16px;
+            }
+
+            .text-field label {
+                position: absolute;
+                top: 12px;
+                left: 10px;
+                color: #aaa;
+                font-size: 16px;
+                pointer-events: none;
+                transition: 0.2s ease all;
+            }
+
+            .text-field.focus label,
+            .text-field input:focus + label,
+            .text-field input:not(:placeholder-shown) + label {
+                top: -10px;
+                left: 8px;
+                font-size: 12px;
+                color: #00bfff;
+                background-color: #222;
+                padding: 0 4px;
+            }
+    </style>
+
+</head>
+
+<body>
+    <div class="logo">
+        <img style="width:60px; height:60px;" src="@Url.Content("~/images/logo.png")" alt="Logo" />
+    </div>
+
+    <nav>
+        <ul class="ul">
+            <li class="li"><a href="#" style="font-size: 20px;">POSTGRADUATE RESEARCH SUPPORT MANAGEMENT</a></li>
+            <li class="li" style="margin-left:200px"><a href="/Home/MainHome" class="hover-nav">HOME</a></li>
+            <li class="li" style="margin-left:30px"><a href="/Home/AboutUs" class="hover-nav">ABOUT US</a></li>
+            <li class="li" style="margin-left:30px"><a href="/Home/ContactUs" class="hover-nav">CONTACT US</a></li>
+            <li class="li" style="margin-left:30px"><a href="/Home/MainLogin" class="hover-nav">LOGIN | REGISTER</a></li>
+        </ul>
+    </nav>
+
+    <div class="splitlogin">
+        <div class="left-login">
+            <img style="width:600px; height:450px" src="@Url.Content("~/images/studentlogin.png")" alt="Student Login" />
+        </div>
+
+        <div class="right-login">
+            <form method="post" asp-action="StudentLogin" asp-controller="Login" id="login-form" class="login-box">
+                <h3 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:30px; color:white;">Student Login</h3>
+
+                @if (!ViewData.ModelState.IsValid)
+                {
+                    <div style="color:red; margin-bottom:10px;">
+                        @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                        {
+                            <p>@error.ErrorMessage</p>
+                        }
+                    </div>
+                }
+
+                 <div name="student-username-login" id="student-username-login" class="text-field">
+                   <input asp-for="StudentEmail" type="text" required />
+                    <span class="span"></span>
+                    <label>Email</label>
+                   
+                </div> 
+
+              @*   <div id="student-username-login" class="text-field">
+                    <input asp-for="StudentEmail" type="text" required placeholder=" " />
+                    <label>Email</label>
+                </div> *@
+
+
+                <div name="student-password-login" id="student-password-login" class="text-field">
+                    <input asp-for="StudentPassword" type="password" required />
+                    <span class="span"></span>
+                    <label>Password</label>
+                </div> 
+
+               @*  <div id="student-password-login" class="text-field">
+                    <input asp-for="StudentPassword" type="password" required placeholder=" " />
+                    <label>Password</label>
+                </div> *@
+
+
+                <input id="login-button" type="submit" value="LOGIN" />
+
+                <p style="margin-top:10px;">
+                    <a href="/Login/ForgotPassword" style="text-decoration: none; margin-top:10px; color:white; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:14px;">Forgot your password?</a>
+                </p>
+
+                <h3 style="margin-top:30px; color:white; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:14px;">
+                    Don't have an account? Register
+                    <a style="color:white; text-decoration:none" href="/Registration/StudentRegistration">
+                        <span class="highlight">here.</span>
+                    </a>
+                </h3>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const inputs = document.querySelectorAll('.text-field input');
+        inputs.forEach(input => {
+            input.addEventListener('focus', () => input.parentNode.classList.add('focus'));
+            input.addEventListener('blur', () => {
+                if (input.value === '') input.parentNode.classList.remove('focus');
+            });
+        });
+
+    </script>
+</body>
+</html>

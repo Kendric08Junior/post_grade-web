@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "WELCOME";
+}
+
+<html>
+<head>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+
+<body>
+    <div class="center">
+        <img style="width:70px; height:70px; margin-bottom:15px;" src="~/images/logo.png" />
+        <div class="progress-container">
+            <div class="progress-bar"></div>
+        </div>
+    </div>
+    <script>
+        window.onload = function () 
+        {
+            document.querySelector('.progress-bar').style.width = '70px';
+        }
+        document.querySelector('.progress-bar').addEventListener('transitionend', function () 
+        {
+            window.location.href = '/Home/MainHome';
+        });
+    </script>
+</body>
+</html>

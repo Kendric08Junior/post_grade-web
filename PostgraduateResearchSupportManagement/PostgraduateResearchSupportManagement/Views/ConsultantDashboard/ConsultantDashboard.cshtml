@@ -1,0 +1,489 @@
+﻿@model List<PostgraduateResearchSupportManagement.Models.Submit.DocumentSubmission>
+@{
+    Layout = "_LayoutNoFooter";
+    ViewData["Title"] = "DASHBOARD | CONSULTANT";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/css/all.min.css"
+          integrity="sha256-mmgLkCYLUQbXn0B1SRqzHar6dCnv9oZFPEC1g1cwlkk="
+          crossorigin="anonymous" />
+    <title>@ViewData["Title"]</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #1c1c1c;
+        }
+
+        .side-menu {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 250px;
+            background-color: rgba(0, 0, 0, 0.4);
+            overflow-y: auto;
+        }
+
+            .side-menu ul {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+            }
+
+            .side-menu li {
+                padding: 10px;
+            }
+
+                .side-menu li:first-child {
+                    background-color: grey;
+                    color: white;
+                    font-size: 20px;
+                    font-weight: bold;
+                    padding: 15px;
+                }
+
+            .side-menu a {
+                color: white;
+                text-decoration: none;
+            }
+
+        .submitted-papers {
+            background-color: rgba(255,255,255,0.08);
+            border-radius: 12px;
+            padding: 1.5em;
+            color: white;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+            transition: transform 0.2s ease;
+        }
+
+            .submitted-papers:hover {
+                transform: scale(1.02);
+            }
+
+        .btn-evaluate {
+            display: inline-block;
+            padding: 0.5em 1em;
+            background-color: #28a745;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 0.5em;
+        }
+
+        .evaluate-form {
+            margin-top: 1em;
+        }
+
+            .evaluate-form input[type=text] {
+                width: 100%;
+                padding: 8px;
+                margin-bottom: 10px;
+            }
+
+            .evaluate-form input[type=file] {
+                margin-bottom: 10px;
+            }
+
+            .evaluate-form button {
+                padding: 0.5em 1em;
+                background-color: #007bff;
+                color: white;
+                border: none;
+                border-radius: 6px;
+                cursor: pointer;
+            }
+
+        .parent-submitted-papers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5em;
+            margin-top: 1em;
+        }
+
+        main section {
+            margin-bottom: 2em;
+        }
+
+        .content-area {
+            margin-left: 240px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="side-menu">
+        <ul>
+            <li>Consultant Dashboard</li>
+            <li><img style="width:35px; height:35px;" src="~/images/documents.png" /> <a href="#Submit">View submitted research papers</a></li>
+            <li><img style="width:35px; height:35px;" src="~/images/consultantprogress.png" /> <a href="#Performance">View my progress</a></li>
+            <li><img style="width:35px; height:35px;" src="~/images/consultantresource.png" /> <a href="#Resources">Consultants resources</a></li>
+            <li><img style="width:35px; height:35px;" src="~/images/consultantcollab.png" /> <a href="#Connect">Consultants connect</a></li>
+            
+        </ul>
+    </div>
+    <div class="panel-container">
+        <div class="header" style="background-color:white; padding:15px; display:flex; justify-content:flex-end; align-items:center;">
+            <div class="user" style="display:flex; align-items:center; color:white;">
+                <h3 style="color: black; margin-top:10px; margin-right: 10px; font-family:'Trebuchet MS', 'Lucida Sans Unicode' , 'Lucida Grande' , 'Lucida Sans' , Arial, sans-serif; font-size:14px;">Welcome, @(Context.Session.GetString("UserName"))</h3>
+                <img style="margin-right:10px; width:30px; height:30px;" src="~/images/user.png" alt="User" />
+                
+                <!-- MESSAGE LIST-->
+                <a asp-controller="Chat" asp-action="Chat" style="text-decoration: none;"><img style="margin-right: 10px; width:30px; height:30px;" src="@Url.Content("~/images/messages.png")" alt="Messages" /></a>
+            </div>
+        </div>
+    </div>
+        <form id="searchForm" style="justify-content: center; align-items: center; display: flex; flex-direction: column;">
+            <div class="search-ai">
+                <input id="searchInput" name="search" style="text-align: center;" type="text" class="search-text" placeholder="How can I help you today?">
+                <button type="submit" class="search-button">
+                    <img src="@Url.Content("~/images/consultantbot.png")" alt="Search">
+                </button>
+            </div>
+        </form>
+
+
+    
+
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                // Apply section switching ONLY to non-chat links
+                const links = document.querySelectorAll('.side-menu a:not(.chat-link)');
+                const sections = document.querySelectorAll('main section');
+
+                function showSection(id) {
+                    sections.forEach(section => {
+                        section.hidden = section.id !== id;
+                    });
+                }
+
+                // Non-chat links use section hide/show
+                links.forEach(link => {
+                    link.addEventListener('click', e => {
+                        e.preventDefault();
+                        const id = link.getAttribute('href')?.substring(1);
+                        if (id) showSection(id);
+                    });
+                });
+
+                // Chat Support link navigates normally
+                const chatLink = document.querySelector('.chat-link');
+                if (chatLink) {
+                    chatLink.addEventListener('click', () => {
+                        window.location.href = chatLink.href;
+                    });
+                }
+
+                // Default section to show on load
+                showSection("Default");
+
+                // === SEARCH FUNCTIONALITY ===
+                const searchForm = document.getElementById('searchForm');
+                const searchInput = document.getElementById('searchInput');
+
+                searchForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const query = searchInput.value.trim().toLowerCase();
+                    if (!query) return;
+
+                    if (query.includes('submit') || query.includes('submission') || query.includes('paper')) {
+                        showSection('Submit');
+                    }
+                    else if (query.includes('performance') || query.includes('progress') || query.includes('rating')) {
+                        showSection('Performance');
+                    }
+                    else if (query.includes('resource') || query.includes('material') || query.includes('guide')) {
+                        showSection('Resources');
+                    }
+                    else if (query.includes('logout') || query.includes('exit')) {
+                        window.location.href = '@Url.Action("MainHome", "Home")';
+                        return;
+                    }
+                    else {
+                        alert('No matching section found.');
+                    }
+
+                    searchInput.value = '';
+                });
+            });
+        </script>
+        @if (TempData["Error"] != null)
+        {
+            <p style="color:red; text-align:center;">@TempData["Error"]</p>
+        }
+        @if (TempData["Success"] != null)
+        {
+            <p style="color:green; text-align:center;">@TempData["Success"]</p>
+        }
+        <main class="content-area">
+            <!-- DEFAULT -->
+            <section id="Default" class="content-section">
+                <div style="margin-top: 20px; width: 800px; border:none;" class="submitted">
+                    <img class="half-image-consultant">
+                </div>
+            </section>
+
+            @* VIEW SUBMITTED DOCUMENTS *@
+        <!-- SUBMITTED DOCUMENTS -->
+        <section id="Submit" hidden>
+            <h3 class="section-title">Submitted documents</h3>
+            @if (Model != null && Model.Any())
+            {
+                <div class="submissions-grid">
+                    @foreach (var submission in Model)
+                    {
+                        <article class="submission-card">
+                            <header class="card-header">
+                                <h4 class="card-university">
+                                    @submission.University
+                                    <small style="display:block; font-size:0.9em; opacity:0.9; margin-top:4px;">
+                                        by <strong>@(string.IsNullOrWhiteSpace(submission.StudentName) ? "Unknown Student" : submission.StudentName)</strong>
+                                    </small>
+                                    <span class="card-id">ID: @submission.Id</span>
+                                </h4>
+                                <span class="urgency-badge urgency-@submission.Urgency.ToLower()">
+                                    @submission.Urgency
+                                </span>
+                            </header>
+                            <div class="card-body">
+                                <p><strong>Department:</strong> @submission.Department</p>
+                                <p><strong>Qualification:</strong> @submission.Qualification</p>
+                                <p><strong>Research Area:</strong> @submission.ResearchArea</p>
+                                <p><strong>Reason:</strong> @submission.Reason</p>
+                                <p class="description"><strong>Description:</strong> @submission.Description</p>
+                                <p class="submitted-at">
+                                    <strong>Submitted:</strong>
+                                    @submission.CreatedAt.ToString("yyyy-MM-dd HH:mm") UTC
+                                </p>
+                                @if (!string.IsNullOrEmpty(submission.FileUrl))
+                                {
+                                    <a href="@Url.Content(submission.FileUrl)" target="_blank" class="btn btn-download">
+                                        View / Download
+                                    </a>
+                                }
+                            </div>
+                            <footer style="border-top:1px solid rgba(255,255,255,0.1);">
+                                <button class="btn btn-evaluate" data-id="@submission.Id">
+                                    Evaluate
+                                </button>
+                                <div class="evaluate-form" style="display:none;">
+                                    <form asp-action="Evaluate" method="post" enctype="multipart/form-data">
+                                        <input type="hidden" name="submissionId" value="@submission.Id" />
+                                        <textarea name="feedback" placeholder="Enter your feedback..." rows="3" required></textarea>
+                                        <input type="text" name="Mark" placeholder="Enter Mark (e.g. 78%)" required />
+                                        <input type="number" name="rating" placeholder="Rating (1-5)" min="1" max="5" required />
+                                        <input type="file" name="uploadedFile" accept=".pdf,.doc,.docx" />
+                                        <button type="submit" class="btn btn-primary">Submit Evaluation</button>
+                                    </form>
+                                </div>
+                                @if (submission.Evaluations != null && submission.Evaluations.Any())
+                                {
+                                    <details class="prev-evals">
+                                        <summary>Previous Evaluations (@submission.Evaluations.Count)</summary>
+                                        <ul>
+                                            @foreach (var eval in submission.Evaluations)
+                                            {
+                                                <li>
+                                                    <strong>Feedback:</strong> @eval.Feedback<br />
+                                                    <strong>Mark:</strong> @eval.Mark<br />
+                                                    @if (!string.IsNullOrEmpty(eval.FileUrl))
+                                                    {
+                                                        <a href="@Url.Content(eval.FileUrl)" target="_blank">Evaluated Document</a>
+                                                    }
+                                                    <br /><em>@eval.SubmittedAt.ToString("yyyy-MM-dd HH:mm") UTC</em>
+                                                </li>
+                                            }
+                                        </ul>
+                                    </details>
+                                }
+                            </footer>
+                        </article>
+                    }
+                </div>
+            }
+           @*  else
+            {
+                <div class="empty-state">
+                    <p>No student submissions yet.</p>
+                </div>
+            } *@
+            else
+            {
+                <div class="empty-state">
+                    @{
+                        var spec = Context.Session.GetString("ConsultantSpecialization") ?? "your field";
+                    }
+                    <p>No submissions in <strong>@spec</strong> yet.</p>
+                </div>
+            }
+        </section>
+
+            @* PERFORMANCE *@
+            <section id="Performance" class="content-section" hidden>
+            <h3 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:30px; color:white;">My progress</h3>
+                <div class="performance-container">
+                    <div style="margin-top: 20px; border: 1px solid grey; border-radius:5px;" class="first-div">
+                        <div style=" margin-top: 20px; margin-bottom: 50px; display: flex">
+                            <img style="height: 20px; width: 20px; cursor: pointer" src="~/images/left-arrow.png" onclick="moveLeft()" />
+                            <div class="review-consultant">
+                                <div style="text-align: center; " class="review-text-consultant">
+                                    <img style="width: 50px; height: 50px; border-radius: 50%;" src="~/images/user.png" />
+                                    <h3 style="color: white; font-size: 14px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif">(get name and surname)</h3>
+                                    <div class="bold-line"></div>
+                                    <h3 style="color: white; font-weight: bold; font-size: 14px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif">(get review title)</h3>
+                                    <p style="color: white; font-size: 14px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif">(get review message)</p>
+                                </div>
+                            </div>
+                            <img style="height: 20px; width: 20px; cursor: pointer" src="~/images/right-arrow.png" onclick="moveRight()" />
+                        </div>
+                        <h3 class="paper-status">My ratings</h3>
+                    </div>
+                    <div class="second-third-divs">
+                        <div style="border: 1px solid grey; border-radius:5px; margin-top: 20px;">
+                            <h3 style="color: white; font-size: 30px" class="paper-name">(get number of submitted research papers from all students)</h3>
+                            <h3 style="color: white;" class="paper-status">Submitted research papers</h3>
+                        </div>
+                        <div style="border: 1px solid grey; border-radius:5px; margin-top: 20px;">
+                            <h3 style="color: white; font-size: 30px" class="paper-name">(get number of research papers evaluated by consultant)</h3>
+                            <h3 class="paper-status">My completed evaluations</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <script>
+                let currentIndex = 0;
+
+                function moveLeft() {
+                    const reviews = document.querySelectorAll('.review-text-consultant');
+                    if (currentIndex > 0) {
+                        currentIndex--;
+                        updateReviews(reviews);
+                    }
+                }
+
+                function moveRight() {
+                    const reviews = document.querySelectorAll('.review-text-consultant');
+                    if (currentIndex < reviews.length - 1) {
+                        currentIndex++;
+                        updateReviews(reviews);
+                    }
+                }
+
+                function updateReviews(reviews) {
+                    reviews.forEach((review, index) => {
+                        review.style.transform = `translateX(-${currentIndex * 100}%)`;
+                    });
+                }
+            </script> 
+
+            @* <section id="Performance" hidden>
+                <div class="performance-container" style="display:flex; flex-direction:column; gap:20px; flex-wrap:wrap;">
+                    <div style="text-align:center; padding:10px; border-radius:5px; background-color:rgba(0,0,0,0.4);">
+                        <h2 style="color:white; margin-bottom:10px;">My Research Papers</h2>
+                        @if (Model != null && Model.Any())
+                        {
+                            <table style="width:100%; border-collapse:collapse; color:white; text-align:left;">
+                                <thead style="background-color:rgba(255,255,255,0.1);">
+                                    <tr>
+                                        <th style="padding:10px;">Paper ID</th>
+                                        <th style="padding:10px;">Current Rating</th>
+                                        <th style="padding:10px;">Rate Now</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var submission in Model)
+                                    {
+                                        <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+                                            <td style="padding:10px;">@submission.Id</td>
+                                            <td style="padding:10px;">
+                                                @{
+                                                    var existingRating = (submission.Evaluations != null && submission.Evaluations.Any())
+                                                    ? submission.Evaluations.Average(e => e.Rating)
+                                                    : 0;
+                                                }
+                                                @(existingRating > 0 ? existingRating.ToString("0.0") : "Not rated yet")
+                                            </td>
+                                            <td style="padding:10px;">
+                                                <form asp-action="RateSubmission" method="post" style="display:flex; align-items:center; gap:5px;">
+                                                    <input type="hidden" name="submissionId" value="@submission.Id" />
+                                                    <select name="rating" style="padding:5px; border-radius:5px;">
+                                                        <option value="1">1 ⭐</option>
+                                                        <option value="2">2 ⭐⭐</option>
+                                                        <option value="3">3 ⭐⭐⭐</option>
+                                                        <option value="4">4 ⭐⭐⭐⭐</option>
+                                                        <option value="5">5 ⭐⭐⭐⭐⭐</option>
+                                                    </select>
+                                                    <button type="submit" style="background-color:#00ffcc; color:black; border:none; padding:5px 10px; border-radius:5px;">Save</button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        }
+                        else
+                        {
+                            <p style="color:gray;">No submissions available.</p>
+                        }
+                    </div>
+                </div>
+            </section>  *@
+
+            @* CONSULTANT RESOURCES *@
+
+            @* CONSULTANT CONNECT *@
+            <section id="Connect" class="content-section" hidden>
+            <h3 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:30px; color:white;">Consultants connect</h3>
+                <div style="margin-top:20px;" class="consultant-connect">
+                    <img style="width: 50px; height: 50px; border-radius: 50%;" src="~/images/user.png" />
+                    <h3 style="margin-left: 20px;" class="paper-name">(get consultant name and surname)</h3>
+                    <h3><a href="#Email" style="margin-left: 350px; font-size:12px; color: white; text-decoration: none; margin-top: 10px; " class="paper-name">Email consultant</a></h3>
+                </div>
+            </section>
+
+            @* EMAIL CONSULTANT*@
+            <section id="Email" class="email, content-section" hidden>
+                <form asp-action="Email" style="height: 220px" method="post" class="user-data-form-box-request">
+                    <div class="text-field">
+                        <input name="review-title" type="text" required>
+                        <span class="span"></span>
+                        <label>Email subject</label>
+                    </div>
+                    <div class="text-field">
+                        <input name="review-text" type="text" required>
+                        <span class="span"></span>
+                        <label>Write your message here</label>
+                    </div>
+                    <input type="submit" value="Send">
+                </form>
+            </section>
+        </main>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const links = document.querySelectorAll('.side-menu a');
+            const sections = document.querySelectorAll('main section');
+            links.forEach(link => {
+                link.addEventListener('click', e => {
+                    e.preventDefault();
+                    const id = link.getAttribute('href').substring(1);
+                    sections.forEach(sec => sec.hidden = sec.id !== id);
+                });
+            });
+            sections.forEach(sec => sec.hidden = sec.id !== 'Default');
+            document.querySelectorAll('.btn-evaluate').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const form = btn.nextElementSibling;
+                    form.style.display = form.style.display === 'none' ? 'block' : 'none';
+                });
+            });
+        });
+    </script>
+</body>
+</html>

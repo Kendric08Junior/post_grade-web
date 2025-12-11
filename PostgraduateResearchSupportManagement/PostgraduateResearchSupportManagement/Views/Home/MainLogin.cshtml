@@ -1,0 +1,58 @@
+﻿@{
+    Layout = "_LayoutNoFooter";
+    ViewData["Title"] = "LOGIN | CHOOSE AN ACCOUNT";
+}
+
+<html>
+<head>
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="logo">
+        <img style="width:60px; height:60px;" src="~/images/logo.png" />
+    </div>
+    <nav>
+        <ul class="ul">
+            <li class="li"><a href="#" style="font-size: 20px;">POSTGRADUATE RESEARCH SUPPORT MANAGEMENT</a></li>
+            <li class="li" style="margin-left:200px"><a href="MainHome" class="hover-nav">HOME</a></li>
+            <li class="li" style="margin-left:30px"><a href="AboutUs" class="hover-nav">ABOUT US</a></li>
+            <li class="li" style="margin-left:30px"><a href="ContactUs" class="hover-nav">CONTACT US</a></li>
+            <li class="li" style="margin-left:30px"><a href="MainLogin" class="hover-nav">LOGIN | REGISTER</a></li>
+        </ul>
+    </nav>
+
+
+    <div style="text-align:center">
+        <form style="margin-bottom: 50px;" method="post" id="login-form" class="login-form-box">
+            <h3 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:30px; color:white;">Choose An Account</h3>
+           
+            
+            <div class="users">
+                <input type="radio" name="option" id="student">
+                <label class="label" for="student">
+                    <a style="color: inherit; text-decoration:none;" href="https://localhost:44339/Login/StudentLogin">
+                        <span class="user-select"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <h3 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:20px;">
+                            Student
+                        </h3>
+                    </a>
+                </label>
+
+                <input type="radio" name="option" id="consultant">
+                <label class="label" for="consultant">
+                    <a style="color: inherit; text-decoration:none;" href="https://localhost:44339/Login/ConsultantLogin">
+                        <span class="user-select"><i class="fas fa-chalkboard-teacher"></i></span>
+                        <h3 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size:20px;">Consultant</h3>
+                    </a>
+                </label>
+            </div>
+
+
+
+
+            <h3><a style="margin-left: 400px; text-decoration: underline; margin-top:5px; color: white; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size: 14px;" href="/Login/AdminLogin">ADMIN</a></h3>
+        </form>
+    </div>
+</body>
+</html>

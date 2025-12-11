@@ -1,0 +1,108 @@
+﻿@{
+    ViewData["Title"] = "CONTACT US";
+    var userName = Context.Session.GetString("UserName");
+    var userUsername = Context.Session.GetString("UserUsername");
+    var userSpecialization = Context.Session.GetString("UserSpecialization");
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="~/css/site.css" />
+    <title>@ViewData["Title"]</title>
+
+    <style>
+        body, h2, h3, p, strong {
+            color: white !important;
+        }
+
+        .contact-container {
+            width: 70%;
+            margin: 40px auto;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            backdrop-filter: blur(6px);
+        }
+
+            .contact-container h2 {
+                font-size: 32px;
+                margin-bottom: 20px;
+            }
+
+            .contact-container h3 {
+                font-size: 24px;
+                margin-top: 25px;
+                margin-bottom: 10px;
+            }
+
+            .contact-container p {
+                font-size: 18px;
+                line-height: 1.6;
+            }
+    </style>
+</head>
+
+<body>
+
+    <div class="logo">
+        <img style="width:60px; height:60px;" src="~/images/logo.png" />
+    </div>
+
+    <nav>
+        <ul class="ul">
+            <li class="li">
+                <a href="#" style="font-size: 20px;">
+                    POSTGRADUATE RESEARCH SUPPORT MANAGEMENT
+                </a>
+            </li>
+
+            <li class="li" style="margin-left:200px">
+                <a href="MainHome" class="hover-nav">HOME</a>
+            </li>
+
+            <li class="li" style="margin-left:30px">
+                <a href="AboutUs" class="hover-nav">ABOUT US</a>
+            </li>
+
+            <li class="li" style="margin-left:30px">
+                <a href="ContactUs" class="hover-nav">CONTACT US</a>
+            </li>
+
+            @if (string.IsNullOrEmpty(userName))
+            {
+                <li class="li" style="margin-left:30px">
+                    <a href="MainLogin" class="hover-nav">LOGIN | REGISTER</a>
+                </li>
+            }
+            else
+            {
+                <li class="li" style="margin-left:30px; color:white">
+                    Welcome, @userName
+                </li>
+            }
+        </ul>
+    </nav>
+
+
+    <div class="contact-container">
+        <h2>Contact Information</h2>
+
+        <h3>Personal Contact</h3>
+        <p>
+            <strong>Name:</strong> Jordan “Bamz” Moyo<br />
+            <strong>Email:</strong> bamz.moyo@example.com<br />
+            <strong>Phone:</strong> 071-555-9021
+        </p>
+
+        <h3>Business Contact</h3>
+        <p>
+            <strong>Business Name:</strong> Bamz Consulting Solutions<br />
+            <strong>Email:</strong> support@bamzconsulting.co.za<br />
+            <strong>Phone:</strong> 010-447-8899<br />
+            <strong>Address:</strong> 42 Salt Ridge Avenue, Johannesburg, South Africa
+        </p>
+    </div>
+
+</body>
+</html>

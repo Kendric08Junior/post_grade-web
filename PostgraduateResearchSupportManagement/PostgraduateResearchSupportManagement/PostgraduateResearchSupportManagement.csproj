@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Remove="wwwroot\images\chatbot.png" />
+    <Content Remove="wwwroot\images\consultantbot.png" />
+    <Content Remove="wwwroot\images\consultantdownload.png" />
+    <Content Remove="wwwroot\images\consultantlogin.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\images\chatbot.png" />
+    <None Include="wwwroot\images\consultantbot.png" />
+    <None Include="wwwroot\images\consultantdownload.png" />
+    <None Include="wwwroot\images\consultantlogin.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Firebase.Auth" Version="1.0.0" />
+    <PackageReference Include="Firebase.Database" Version="1.0.0" />
+    <PackageReference Include="FirebaseAdmin" Version="3.4.0" />
+    <PackageReference Include="FirebaseDatabase.net" Version="5.0.0" />
+    <PackageReference Include="FirebaseStorage.net" Version="1.0.3" />
+    <PackageReference Include="Google.Cloud.Firestore" Version="3.10.0" />
+  </ItemGroup>
+
+</Project>

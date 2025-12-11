@@ -1,0 +1,143 @@
+﻿@{
+    ViewData["Title"] = "HOME";
+    var userName = Context.Session.GetString("UserName");
+    var userUsername = Context.Session.GetString("UserUsername");
+    var userSpecialization = Context.Session.GetString("UserSpecialization");
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="~/css/site.css" />
+    <title>@ViewData["Title"]</title>
+</head>
+<body>
+    <div class="logo">
+        <img style="width:60px; height:60px;" src="~/images/logo.png" />
+    </div>
+    <nav>
+        <ul class="ul">
+            <li class="li"><a href="#" style="font-size: 20px;">POSTGRADUATE RESEARCH SUPPORT MANAGEMENT</a></li>
+            <li class="li" style="margin-left:200px"><a href="MainHome" class="hover-nav">HOME</a></li>
+            <li class="li" style="margin-left:30px"><a href="AboutUs" class="hover-nav">ABOUT US</a></li>
+            <li class="li" style="margin-left:30px"><a href="ContactUs" class="hover-nav">CONTACT US</a></li>
+            @if (string.IsNullOrEmpty(userName))
+            {
+                <li class="li" style="margin-left:30px"><a href="MainLogin" class="hover-nav">LOGIN | REGISTER</a></li>
+            }
+            else
+            {
+                <li class="li" style="margin-left:30px; color:white">Welcome, @userName</li>
+            }
+        </ul>
+    </nav>
+
+    @* Display user info if logged in *@
+    @if (!string.IsNullOrEmpty(userName))
+    {
+        <div style="color:white; margin:20px 70px;">
+            <h2>Welcome, @userName!</h2>
+            <p>Username: @userUsername</p>
+            @if (!string.IsNullOrEmpty(userSpecialization))
+            {
+                <p>Specialization: @userSpecialization</p>
+            }
+        </div>
+    }
+
+    <div class="splithome">
+        <div style="background-color: rgba(0, 0, 0, 0.4);" class="left-side">
+            <h3 style="color: white; margin-top:50px; font-size:50px;font-family: 'Times New Roman';  margin-left:70px">Dreams don't work,</h3>
+            <h3 style="color: white; font-size:50px;font-family: 'Times New Roman';  margin-left:70px">unless you do.</h3>
+            <p style="color: white; font-size: 14px; margin-top:30px; margin-left:70px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif">
+                Postgraduate research support managemet offers
+                <br>postgraduates a centralized hub for research
+                <br>guidance, including services like one-on-one
+                <br>research training with expert consultants
+                <br>and access to funding information and
+                <br>support resources.
+            </p>
+            <div class="learn">
+                <p><a href="AboutUs" style="font-size: 14px; text-decoration:none; color:black; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif">Learn more</a></p>
+                <img src="~/images/learn-arrow.png" width=29 />
+            </div>
+        </div>
+        <div class="right-side">
+            <img style="width:600px; height:450px" src="~/images/home.png" />
+        </div>
+    </div>
+
+    @* EXPLORE *@
+    <h3 style="color:white; text-align:center;font-family: 'Times New Roman'; margin-top:50px;">Explore</h3>
+    <div class="animated-explore" id="animatedExplore">
+        <img class="left-image" style="margin-left:230px; margin-top:50px; width:348px; height:400px" src="~/images/explorestudents.png" />
+        <img class="right-image" style="margin-top:50px; width:348px; height:400px" src="~/images/explorescientist.png" />
+        <img class="bottom-image" style="margin-top:5px; margin-left:230px; width:700px; height:400px" src="~/images/explorefinancialsupport.png" />
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const animatedElement = document.getElementById('animatedExplore');
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.5
+            };
+
+            const observerCallback = (entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('in-view');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            };
+            const observer = new IntersectionObserver(observerCallback, observerOptions);
+            observer.observe(animatedElement);
+        });
+    </script>
+
+    @* REVIEWS *@
+    <h3 style="color:white; text-align:center;font-family: 'Times New Roman'; margin-top:50px;">Community Reviews</h3>
+    <div style="margin-bottom: 50px; display: flex">
+        <img style="cursor: pointer; height: 20px; width: 20px" src="~/images/left-arrow.png" onclick="moveLeft()" />
+        <div class="reviews">
+            <div style="text-align: center; " class="review-text">
+                <img style="width: 50px; height: 50px; border-radius: 50%;" src="~/images/user.png" />
+                <h3 style="color: white; font-size: 14px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif">(get name and surname)</h3>
+                <div class="bold-line"></div>
+                <h3 style="color: white; font-weight: bold; font-size: 14px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif">(get review title)</h3>
+                <p style="color: white; font-size: 14px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif">(get review message)</p>
+            </div>
+        </div>
+        <img style="cursor: pointer; height: 20px; width: 20px" src="~/images/right-arrow.png" onclick="moveRight()" />
+    </div>
+
+    <script>
+        let currentIndex = 0;
+
+        function moveLeft() {
+            const reviews = document.querySelectorAll('.review-text');
+            if (currentIndex > 0) {
+                currentIndex--;
+                updateReviews(reviews);
+            }
+        }
+
+        function moveRight() {
+            const reviews = document.querySelectorAll('.review-text');
+            if (currentIndex < reviews.length - 1) {
+                currentIndex++;
+                updateReviews(reviews);
+            }
+        }
+
+        function updateReviews(reviews) {
+            reviews.forEach((review, index) => {
+                review.style.transform = `translateX(-${currentIndex * 100}%)`;
+            });
+        }
+    </script>
+</body>
+</html>
